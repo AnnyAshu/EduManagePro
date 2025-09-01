@@ -1,0 +1,8 @@
+{
+  "/api": {
+    "target": "https://localhost:7152", // 👈 yahan apna backend API base URL daalo
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}
