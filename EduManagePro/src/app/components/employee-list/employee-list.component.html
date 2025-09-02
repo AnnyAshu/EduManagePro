@@ -1,22 +1,24 @@
 <h2>Employee List</h2>
 
-<table border="1" cellpadding="8">
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Name</th>
-      <th>Email</th>
-      <th>Department</th>
-      <th>Salary</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr *ngFor="let emp of employees$ | async">
-      <td>{{ emp.id }}</td>
-      <td>{{ emp.name }}</td>
-      <td>{{ emp.email || '-' }}</td>
-      <td>{{ emp.department || '-' }}</td>
-      <td>{{ emp.salary || '-' }}</td>
-    </tr>
-  </tbody>
-</table>
+<div class="employee-card">
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Department</th>
+        <th>Salary</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let emp of employees$ | async">
+        <td>{{ emp.id }}</td>
+        <td>{{ emp.name }}</td>
+        <td>{{ emp.email || '-' }}</td>
+        <td>{{ emp.department || '-' }}</td>
+        <td>{{ emp.salary || '-' }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

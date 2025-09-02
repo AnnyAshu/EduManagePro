@@ -12,3 +12,65 @@ td, th {
   padding: 8px;
   text-align: left;
 }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff; /* White background */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* Soft shadow */
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #f4f4f4; /* Light gray header */
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background-color: #fafafa; /* Alternate row color */
+}
+
+tr:hover {
+  background-color: #f1f1f1; /* Highlight on hover */
+}
+/* Card container */
+.employee-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow-x: auto; /* Responsive for small screens */
+}
+
+  /* Table styling */
+  .employee-card table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+  }
+
+  .employee-card th,
+  .employee-card td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+  }
+
+  .employee-card th {
+    background-color: #f8f8f8;
+    font-weight: bold;
+  }
+
+  .employee-card tr:nth-child(even) {
+    background-color: #fafafa;
+  }
+
+  .employee-card tr:hover {
+    background-color: #f1f1f1;
+  }
+

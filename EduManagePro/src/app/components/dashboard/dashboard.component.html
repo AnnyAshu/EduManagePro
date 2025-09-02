@@ -2,14 +2,35 @@
   <!-- Sidebar -->
   <aside class="sidebar" [class.collapsed]="isCollapsed">
     <div class="logo">MyAdmin</div>
-    <h3 class="menu-title">Menu</h3>
+
     <ul>
-      <li routerLink="employees" routerLinkActive="active">
-        <i class="bx bx-group"></i> <span>Employee List</span>
+      <!-- Employee Menu -->
+      <li>
+        <i class="bx bx-group"></i>
+        <span>Employee</span>
       </li>
-      <li (click)="logout()">
-        <i class="bx bx-log-out"></i> <span>Logout</span>
+      <ul class="submenu" *ngIf="!isCollapsed">
+        <li routerLink="employees" routerLinkActive="active">
+          <i class="bx bx-list-ul"></i> <span>Employee List</span>
+        </li>
+        <li routerLink="add-employee" routerLinkActive="active">
+          <i class="bx bx-user-plus"></i> <span>Add Employee</span>
+        </li>
+      </ul>
+
+      <!-- Admin Menu -->
+      <li>
+        <i class="bx bx-cog"></i>
+        <span>Admin</span>
       </li>
+      <ul class="submenu" *ngIf="!isCollapsed">
+        <li routerLink="create-city" routerLinkActive="active">
+          <i class="bx bx-plus-circle"></i> <span>Create City</span>
+        </li>
+        <li routerLink="city-list" routerLinkActive="active">
+          <i class="bx bx-map"></i> <span>City List</span>
+        </li>
+      </ul>
     </ul>
   </aside>
 
@@ -20,6 +41,13 @@
         <i class="bx bx-menu"></i>
       </button>
       <h2>Dashboard</h2>
+
+      <!-- Logout on right side -->
+      <div class="header-right">
+        <button class="logout-btn" (click)="logout()">
+          <i class="bx bx-log-out"></i> Logout
+        </button>
+      </div>
     </header>
 
     <section class="page-content">
