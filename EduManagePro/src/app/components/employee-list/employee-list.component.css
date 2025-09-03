@@ -74,3 +74,72 @@ tr:hover {
     background-color: #f1f1f1;
   }
 
+.employee-table-container {
+  max-height: 500px; /* Fixed height for scroll */
+  overflow-y: auto; /* Vertical scroll */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+/* Table styling */
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  table-layout: fixed; /* Fixes column widths */
+}
+
+  .employee-table th,
+  .employee-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+    font-size: 14px;
+    word-wrap: break-word; /* Handle long text */
+  }
+
+  /* Header row fixed on top */
+  .employee-table th {
+    background-color: #f4f4f4;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    text-transform: uppercase;
+    font-weight: bold;
+  }
+
+  .employee-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+  }
+
+  .employee-table tbody tr:hover {
+    background-color: #f1f7ff;
+  }
+/* Loader container center */
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px; /* Adjust as needed */
+}
+
+/* Red spinner */
+.spinner {
+  border: 8px solid #f3f3f3; /* Light gray background */
+  border-top: 8px solid red; /* Red spinning part */
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+}
+
+/* Spin animation */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}

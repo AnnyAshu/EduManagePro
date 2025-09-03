@@ -1,24 +1,52 @@
 <h2>Employee List</h2>
 
+<!-- Loader -->
+<div class="loader-container" *ngIf="!(employees$ | async)">
+  <div class="spinner"></div>
+</div>
+
+<div class="employee-table-container" *ngIf="employees$ | async as employees">
+  <table class="employee-table">
+    <thead>
+      <tr>
+        <th style="width: 120px;">Uniques ID</th>
+        <th style="width: 250px;">Full Name</th>
+        <th style="width: 300px;">Additional Contact</th>
+        <th style="width: 120px;">Person Type</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let emp of employees">
+        <td>{{ emp.businessEntityID || '-' }}</td>
+        <td>{{ emp.firstName || '-' }} {{ emp.middleName || '' }} {{ emp.lastName || '-' }}</td>
+        <td>{{ emp.additionalContactInfo || '-' }}</td>
+        <td>{{ emp.personType || '-' }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+
+<!--<h2>Employee List</h2>
+
 <div class="employee-card">
   <table>
     <thead>
       <tr>
         <th>ID</th>
         <th>Name</th>
-        <th>Email</th>
-        <th>Department</th>
-        <th>Salary</th>
+        <th>Contact Info</th>
+        <th>Person Type</th>
       </tr>
     </thead>
     <tbody>
       <tr *ngFor="let emp of employees$ | async">
-        <td>{{ emp.id }}</td>
-        <td>{{ emp.name }}</td>
-        <td>{{ emp.email || '-' }}</td>
-        <td>{{ emp.department || '-' }}</td>
-        <td>{{ emp.salary || '-' }}</td>
+        <td>{{ emp.businessEntityID }}</td>
+        <td>{{ emp.firstName }} {{ emp.middleName }}  {{ emp.lastName }}</td>
+        <td>{{ emp.additionalContactInfo }}</td>
+        <td>{{ emp.personType  }}</td>
       </tr>
     </tbody>
   </table>
-</div>
+</div>-->

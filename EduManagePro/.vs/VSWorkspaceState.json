@@ -3,7 +3,11 @@
     "",
     "\\public",
     "\\src",
-    "\\src\\app"
+    "\\src\\app",
+    "\\src\\app\\components",
+    "\\src\\app\\components\\dashboard",
+    "\\src\\app\\components\\employee-list"
   ],
+  "SelectedNode": "\\src\\app\\components\\dashboard\\dashboard.component.ts",
   "PreviewInSolutionExplorer": false
 }
